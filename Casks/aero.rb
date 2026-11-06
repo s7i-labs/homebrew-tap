@@ -1,6 +1,6 @@
 cask "aero" do
-  version "0.1.0"
-  sha256 "0b52d09ccdfeb817817e0925b134dbd09ed04fa2efbda538dd17758b368b709a"
+  version "0.2.0"
+  sha256 "92badecfc54e2d1fb673de8d82bba50a70cd46e80fa09ef7f22568b6c0837301"
 
   url "https://releases.aero.s7i.dev/aero/stable/#{version}/Aero-macos-arm64-#{version}.dmg"
   name "Aero"
