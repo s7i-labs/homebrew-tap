@@ -1,6 +1,6 @@
 cask "kvmate" do
-  version "1.1"
-  sha256 "3226c2661e77e48713bb514cd948787dfa4c387fb8a20c48cbae238d7fb29db2"
+  version "1.1.1"
+  sha256 "ae40de75b49d595428a2cf3d984b9b3eb4615e46bcba3cf921f2fa8d3bd4e616"
 
   url "https://releases.kvmate.s7i.dev/kvmate/stable/#{version}/KVMate-#{version}.dmg"
   name "KVMate"
