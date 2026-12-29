@@ -1,10 +1,10 @@
 cask "aero" do
-  version "0.2.0"
-  sha256 "92badecfc54e2d1fb673de8d82bba50a70cd46e80fa09ef7f22568b6c0837301"
+  version "0.3.0"
+  sha256 "00884f5967a972c4023c5a76d89c027a988197fcf2833aa0c00fdcce9fab477f"
 
   url "https://releases.aero.s7i.dev/aero/stable/#{version}/Aero-macos-arm64-#{version}.dmg"
   name "Aero"
-  desc "Go editor"
+  desc "Code editor"
   homepage "https://s7i.dev/"
 
   livecheck do
@@ -19,15 +19,6 @@ cask "aero" do
 
   app "Aero.app"
   binary "#{appdir}/Aero.app/Contents/Resources/app/bin/aero"
-
-  # The DMG's Aero.app is a self-extracting wrapper; unpack the signed app it carries,
-  # as its first launch would, so the binary above exists.
-  preflight_steps do
-    move "Aero.app/Contents/Resources/*.tar.zst", "Aero.app.tar.zst", source_glob: true
-    remove "Aero.app", recursive: true
-    run "/usr/bin/tar", args: ["-xf", "{{staged_path}}/Aero.app.tar.zst", "-C", "{{staged_path}}"]
-    remove "Aero.app.tar.zst"
-  end
 
   zap trash: [
     "~/Library/Application Support/Aero",
